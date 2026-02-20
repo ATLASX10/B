@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a0e27">
+    <title>ES Board — God Version (Ultra Premium)</title>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        :root {
+            --primary: #00d4ff;
+            --secondary: #ff006e;
+            --tertiary: #8338ec;
+            --accent: #ffbe0b;
+            --bg-dark: #0a0e27;
+            --bg-light: #f8f9fa;
+            --surface-dark: rgba(15, 23, 42, 0.7);
+            --surface-light: rgba(248, 249, 250, 0.9);
+            --text-dark: #e0e0e0;
+            --text-light: #1a1a1a;
+            --border-color: rgba(0, 212, 255, 0.2);
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.5);
+            --glow-primary: 0 0 20px rgba(0, 212, 255, 0.5);
+            --glow-secondary: 0 0 20px rgba(255, 0, 110, 0.5);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, var(--bg-dark) 0%, #1a1a3e 100%);
+            color: var(--text-dark);
+            overflow: hidden;
+            height: 100vh;
+            height: 100dvh;
+            position: relative;
+            contain: layout style paint;
+            margin: 0;
+            padding: 0;
+            padding-top: max(0px, env(safe-area-inset-top));
+            padding-bottom: max(0px, env(safe-area-inset-bottom));
+        }
+
+        body.light-theme {
+            background: linear-gradient(135deg, var(--bg-light) 0%, #e8eef7 100%);
+            color: var(--text-light);
+        }
+
+        /* Animated Background */
+        body::before {
+            content: ''; 
+... (file truncated for backup) ...
+</html>
